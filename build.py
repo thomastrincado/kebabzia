@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Genera el sitio estatico de Kebabzia en ./public (sin dependencias)."""
+import base64
 import html
 import json
 import pathlib
@@ -45,6 +46,26 @@ ARTICULOS = [
 <p>Nada de lo anterior es irregular. Kebabzia lo publica porque la tabla ya estaba hecha.</p>
 <p>Lasagabaster está en su derecho de cambiar de salsa. Lo que sorprende es la velocidad con la que ha pasado de imaginar el pedido de su hijo dentro de medio siglo a no tener claro el suyo de mañana. La pregunta es si estamos ante un ejercicio de autocrítica o ante un cambio de posicionamiento coincidente con el nuevo reparto de botes.</p>
 <p>Al cierre de esta edición, Lasagabaster había pedido «mitad y mitad», extremo que Kebabzia ya analiza en una segunda tabla.</p>
+""",
+    },
+    {
+        "slug": "sumando-cosas-legales-sale-una-cifra-que-suena-ilegal",
+        "seccion": "Mostrador",
+        "autor": "Iñaki Durumendi",
+        "titulo": "Medio digital descubre que, sumando suficientes cosas legales, sale una cifra que suena ilegal",
+        "entradilla": "«Investigar es copiar lo que ya está en el boletín y poner TOTAL debajo», explica su director.",
+        "cuerpo": """
+<p><span class="lugar">BILBAO.</span> Tras colocar en una misma columna nueve importes sin relación entre sí, todos ellos públicos, legales y abonados a lo largo de siete años, el director de un medio digital vizcaíno anunció el lunes el hallazgo de una cifra que suena ilegal. «Por separado no dicen nada. Un durum, 6,50 euros. Quién se va a indignar con 6,50 euros. Pero los pones en columna, tiras de autosuma y de repente tienes un número con el que ya se puede titular», explicó el director, de 54 años, añadiendo que el método funciona con cualquier cosa y que el año pasado obtuvo «una trama de 31.400 euros» sumando lo que un vecino de Deusto había pagado de comunidad desde 1998. «La gente cree que investigar es descubrir algo oculto. No. Investigar es copiar lo que ya está en el boletín y poner TOTAL debajo, en negrita. Si además añades "sin IVA", parece que hay más». Al cierre de esta edición, el director había sumado sus propias facturas de la luz y se había exigido explicaciones.</p>
+""",
+    },
+    {
+        "slug": "el-futuro-cunado-del-primo-de-un-concejal-tiene-trabajo",
+        "seccion": "Inquietos",
+        "autor": "Iñaki Durumendi",
+        "titulo": "Exclusiva: el futuro cuñado del primo de un concejal tiene un trabajo y cobra por él",
+        "entradilla": "Kebabzia no ha hallado relación entre el parentesco y el sueldo, por lo que se limita a ponerlos en el mismo titular.",
+        "cuerpo": """
+<p><span class="lugar">GETXO.</span> Según ha podido confirmar este medio tras consultar una invitación de boda, Unai Zabala, de 34 años, que el próximo septiembre se convertirá en cuñado del primo segundo de un concejal de Parques y Jardines, percibe desde hace años un salario a cambio de trabajar. «Cobra todos los meses, con una regularidad que llama la atención», señaló el autor de la exclusiva, precisando que Zabala es administrativo en una empresa de ascensores y que el concejal no le conoce. «No hemos encontrado ninguna relación entre el parentesco y el sueldo, de modo que nos limitamos a colocar ambas cosas en el mismo titular y que el lector saque sus conclusiones. Nosotros no afirmamos nada. Nosotros yuxtaponemos». Al cierre de esta edición, Kebabzia investigaba a una mujer de Algorta que en 2019 compartió ascensor con un viceconsejero.</p>
 """,
     },
     {
@@ -148,6 +169,18 @@ ARTICULOS = [
     },
 ]
 
+ANUNCIOS = [
+    ("Sirimiri Premium", "La lluvia de siempre, ahora por suscripción. Plan Básico: calabobos. Plan Pro: te moja también por dentro.", "Empápate"),
+    ("Cuadrilla Ventures", "Convertimos tu cuadrilla en una startup. Ronda pre-pote abierta. Valoración actual: seis zuritos.", "Haz tu pitch en la barra"),
+    ("Subvenciona-T Consultores", "¿Tu empresa aún no ha salido en una tabla? Te tramitamos la ayuda y te avisamos cuando alguien la sume.", "Pide tu fila"),
+    ("Abando Homes", "Estudio de 28 m² con vistas a otro estudio de 28 m². 395.000 €. A un paso de todo lo que ya no podrás pagar.", "Visítalo de lado"),
+    ("Academia Ni Tan Mal", "Aprende a expresar entusiasmo en Bilbao. Nivel 1: «Bueno». Nivel 2: «Ni tan mal». Nivel experto: asentir.", "Matricúlate, o no"),
+    ("Txoko Coworking", "Mesa compartida, wifi y un señor que te explica cómo se hace bien el marmitako. 390 € al mes, sociedad gastronómica no incluida.", "Reserva taburete"),
+    ("Pintxo Cloud", "Tortilla como servicio. Con cebolla, sin cebolla y modo neutral para comidas de empresa.", "Despliega tu gilda"),
+    ("Baserri Blockchain", "Tokenizamos tu caserío. La amama todavía no lo sabe.", "Mina en el pajar"),
+    ("Puente Colgante Capital", "Invertimos en fase pre-idea. Nos da igual lo que hagas mientras digas «ecosistema» tres veces.", "Cruza a la otra margen"),
+]
+
 RANKINGS = [
     "Mayores compras de durum de la historia",
     "Principales unicornios de mi calle",
@@ -159,6 +192,7 @@ RANKINGS = [
 
 WORKER = """// Generado por build.py. No editar a mano.
 const ARCHIVOS = __ARCHIVOS__;
+const BINARIOS = __BINARIOS__;
 const TIPOS = { html: "text/html; charset=utf-8", css: "text/css; charset=utf-8", svg: "image/svg+xml" };
 
 function responder(ruta, status) {
@@ -182,6 +216,10 @@ export default {
     }
     let ruta = decodeURIComponent(url.pathname);
     if (ruta.endsWith("/")) ruta += "index.html";
+    if (BINARIOS[ruta] !== undefined) {
+      const bytes = Uint8Array.from(atob(BINARIOS[ruta]), (c) => c.charCodeAt(0));
+      return new Response(bytes, { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400" } });
+    }
     if (ARCHIVOS[ruta] !== undefined) return responder(ruta, 200);
     if (ARCHIVOS[ruta + ".html"] !== undefined) return responder(ruta + ".html", 200);
     return responder("/404.html", 404);
@@ -194,7 +232,16 @@ def e(s):
     return html.escape(s, quote=True)
 
 
-def pagina(titulo, contenido, raiz=""):
+def anuncio(i, clase=""):
+    marca, texto, boton = ANUNCIOS[i % len(ANUNCIOS)]
+    return (
+        f'<div class="anuncio {clase}" role="complementary" aria-label="Publicidad satírica">'
+        f'<span class="pub">Publicidad</span><strong>{e(marca)}</strong>'
+        f'<p>{e(texto)}</p><span class="boton">{e(boton)}</span></div>'
+    )
+
+
+def pagina(titulo, contenido, raiz="", n=0):
     nav = "".join(f'<a href="{raiz}index.html#{e(s.lower())}">{e(s)}</a>' for s in SECCIONES)
     ultimos = "".join(
         f'<li><a href="{raiz}{a["slug"]}.html">{e(a["titulo"])}</a></li>' for a in ARTICULOS[:5]
@@ -220,14 +267,19 @@ def pagina(titulo, contenido, raiz=""):
 <header class="cabecera">
 <a class="logo" href="{raiz}index.html"><span class="logo-k">K</span>ebabzia</a>
 <p class="lema">Revista online para el emprendedor del kebab</p>
+<p class="divisa">«Todo es legal, pero lo hemos sumado»</p>
 <nav>{nav}</nav>
 </header>
+<div class="marco-anuncio">{anuncio(n, "horizontal")}</div>
 <div class="marco">
 <main>{contenido}</main>
 <aside>
 <section><h2>Lo último</h2><ul>{ultimos}</ul></section>
+{anuncio(n + 3)}
+<section class="caja"><h2>El sumatorio del día</h2><p class="suma">9.412 €</p><p>Cafés que ha tomado un vecino de Deusto desde 2011. Todo legal. Lo hemos sumado.</p></section>
 <section><h2>Lo más leído (por nosotros)</h2><ol>{leidos}</ol></section>
 <section><h2>Rankings</h2><ul>{rankings}</ul></section>
+{anuncio(n + 6)}
 <section class="caja"><h2>Suscríbete</h2><p>Recibe cada mañana una pregunta sin respuesta en tu correo. De momento no tenemos correo.</p></section>
 </aside>
 </div>
@@ -262,7 +314,9 @@ def construir():
 <h2 class="franja">Último</h2>
 """
     vistos = {principal["seccion"].lower()}
-    for a in resto:
+    for i, a in enumerate(resto):
+        if i in (3, 7):
+            portada += anuncio(i + 1, "horizontal")
         sec = a["seccion"].lower()
         ancla = f' id="{e(sec)}"' if sec not in vistos else ""
         vistos.add(sec)
@@ -279,7 +333,7 @@ def construir():
         pagina("Kebabzia. Revista online para el emprendedor del kebab", portada), encoding="utf-8"
     )
 
-    for a in ARTICULOS:
+    for n, a in enumerate(ARTICULOS, start=1):
         cuerpo = f"""<article class="entrada">
 <span class="etiqueta">{e(a['seccion'])}</span>
 <h1>{e(a['titulo'])}</h1>
@@ -287,17 +341,21 @@ def construir():
 <p class="entradilla">{e(a['entradilla'])}</p>
 {a['cuerpo']}
 <div class="autor">
+<img src="autor.jpg" width="120" height="120" alt="Retrato del personaje ficticio Iñaki Durumendi: un hombre con txapela cuya cara queda tapada por la cinta de papel de una calculadora" loading="lazy">
+<div>
 <h2>Sobre el autor</h2>
-<p><strong>Iñaki Durumendi</strong> es un personaje ficticio. Director, redactor y lector de Kebabzia. Ha coescrito dos servilletas sobre el Durum 2.0. Este portal lo incluye todos los años en la lista de las 25 personas más influyentes de este portal.</p>
+<p><strong>Iñaki Durumendi</strong> es un personaje ficticio. Director, redactor y lector de Kebabzia. Ha coescrito dos servilletas sobre el Durum 2.0. Este portal lo incluye todos los años en la lista de las 25 personas más influyentes de este portal. No concede entrevistas porque tendría que hacérselas él.</p>
+</div>
 </div>
 </article>"""
-        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo), encoding="utf-8")
+        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo, n=n), encoding="utf-8")
 
     sobre = """<article class="entrada">
 <h1>Aviso legal y de sátira</h1>
 <p>Kebabzia es una web de humor. Publica ficción satírica en la tradición de las revistas de parodia informativa: titulares solemnes para hechos absurdos.</p>
 <p>Todo lo que aparece aquí es inventado: las personas, las citas, las cifras, las tablas, los tiques y el Döner Abando. Ninguna noticia describe hechos reales ni debe leerse como información. Ningún personaje representa a una persona real.</p>
 <p>Lo que sí parodiamos son costumbres del periodismo económico local: el titular con pregunta, la tabla con total en negrita y la frase «está en su derecho, pero».</p>
+<p>Los anuncios también son de broma: las marcas no existen y no se vende nada. La foto del autor es una imagen generada de un personaje inventado.</p>
 <p>Kebabzia no tiene relación con ningún otro medio de comunicación, se llame como se llame.</p>
 </article>"""
     (OUT / "sobre.html").write_text(pagina("Aviso legal y de sátira | Kebabzia", sobre), encoding="utf-8")
@@ -310,9 +368,12 @@ def construir():
         encoding="utf-8",
     )
     # Worker con el sitio embebido (se despliega con `npx wrangler deploy`)
-    archivos = {"/" + f.name: f.read_text(encoding="utf-8") for f in sorted(OUT.iterdir())}
-    (ROOT / "worker.js").write_text(WORKER.replace("__ARCHIVOS__", json.dumps(archivos, ensure_ascii=False)), encoding="utf-8")
-    print(f"{len(archivos)} archivos en {OUT} y worker.js")
+    todos = sorted(OUT.iterdir())
+    archivos = {"/" + f.name: f.read_text(encoding="utf-8") for f in todos if f.suffix != ".jpg"}
+    binarios = {"/" + f.name: base64.b64encode(f.read_bytes()).decode() for f in todos if f.suffix == ".jpg"}
+    js = WORKER.replace("__ARCHIVOS__", json.dumps(archivos, ensure_ascii=False)).replace("__BINARIOS__", json.dumps(binarios))
+    (ROOT / "worker.js").write_text(js, encoding="utf-8")
+    print(f"{len(todos)} archivos en {OUT} y worker.js")
 
 
 if __name__ == "__main__":

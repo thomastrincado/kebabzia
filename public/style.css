@@ -49,3 +49,18 @@ footer{border-top:3px double var(--tinta);max-width:1120px;margin:20px auto 0;pa
 .lugar{font:700 14px/1 system-ui,sans-serif;letter-spacing:.06em}
 .cifras td:first-child{font:700 34px/1.1 Georgia,serif;color:var(--salsa);text-align:right;white-space:nowrap;width:1%;padding-right:18px}
 .cifras td:last-child{text-align:left;white-space:normal;font-size:17px;vertical-align:middle}
+.divisa{margin:-10px 0 16px;font-size:15px;color:var(--salsa);font-weight:700}
+.marco-anuncio{max-width:1120px;margin:22px auto 0;padding:0 20px}
+.anuncio{position:relative;display:block;margin:0 0 30px;padding:26px 18px 18px;border:1px dashed var(--gris);background:var(--caja);font-family:system-ui,sans-serif;text-align:center}
+.anuncio .pub{position:absolute;top:6px;left:10px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.anuncio strong{display:block;font:700 22px/1.15 Georgia,serif;margin-bottom:6px}
+.anuncio p{margin:0 0 12px;font-size:14.5px;line-height:1.45}
+.anuncio .boton{display:inline-block;background:var(--tinta);color:var(--papel);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:2px}
+.anuncio.horizontal{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 22px;text-align:left;padding:24px 20px 16px}
+.anuncio.horizontal strong,.anuncio.horizontal p{margin:0}
+main .anuncio.horizontal{margin:22px 0 0}
+@media (max-width:700px){.anuncio.horizontal{grid-template-columns:1fr;text-align:center}}
+.autor{display:flex;gap:18px;align-items:flex-start}
+.autor img{border-radius:50%;flex:none;object-fit:cover;object-position:50% 30%}
+@media (max-width:480px){.autor{flex-direction:column;align-items:center}}
+.suma{font:700 40px/1 Georgia,serif!important;color:var(--salsa);margin:4px 0 8px!important}
