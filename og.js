@@ -51,7 +51,7 @@ h1{font-weight:700;line-height:1.1;letter-spacing:-1px}
       let px = 78;
       do { t.style.fontSize = px + "px"; px -= 2; } while (caja.scrollHeight > caja.clientHeight && px > 30);
     });
-    await page.screenshot({ path: path.join(__dirname, "static", img), type: "jpeg", quality: 82 });
+    await page.screenshot({ path: path.join(__dirname, "static", img), type: "jpeg", quality: 68 });
     console.log(img);
   }
   await browser.close();
