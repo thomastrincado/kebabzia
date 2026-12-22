@@ -4,4 +4,5 @@ Web satírica estática (kebabzia.com). Todo el contenido es ficción humorísti
 
 - `build.py`: contenido y plantillas. Genera `public/` y `worker.js` (el sitio embebido en un Worker).
 - `static/`: CSS y favicon.
-- Publicar: `python3 build.py && npx wrangler deploy`
+- `og.js`: genera las imágenes para redes (`static/og-*.jpg`, 1200x630) con Playwright.
+- Publicar: `python3 build.py && node og.js && python3 build.py && npx wrangler deploy`

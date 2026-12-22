@@ -300,7 +300,11 @@ def anuncio(i, clase=""):
     )
 
 
-def pagina(titulo, contenido, raiz="", n=0):
+SITIO = "https://kebabzia.com"
+DESC = "Kebabzia, revista online satírica para el emprendedor del kebab. Todo lo publicado es ficción humorística."
+
+
+def pagina(titulo, contenido, raiz="", n=0, desc=DESC, ruta="", og="portada", og_titulo=None, seccion="Sátira", tipo="website"):
     nav = "".join(f'<a href="{raiz}index.html#{e(s.lower())}">{e(s)}</a>' for s in SECCIONES)
     ultimos = "".join(
         f'<li><a href="{raiz}{a["slug"]}.html">{e(a["titulo"])}</a></li>' for a in ARTICULOS[:5]
@@ -317,7 +321,23 @@ def pagina(titulo, contenido, raiz="", n=0):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titulo)}</title>
-<meta name="description" content="Kebabzia, revista online satírica para el emprendedor del kebab. Todo lo publicado es ficción humorística.">
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{SITIO}/{ruta}">
+<meta property="og:site_name" content="Kebabzia">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="{tipo}">
+<meta property="og:url" content="{SITIO}/{ruta}">
+<meta property="og:title" content="{e(og_titulo or titulo)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{SITIO}/og-{og}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(og_titulo or titulo)}. Kebabzia, sátira.">
+<meta property="article:section" content="{e(seccion)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{e(og_titulo or titulo)}">
+<meta name="twitter:description" content="{e(desc)}">
+<meta name="twitter:image" content="{SITIO}/og-{og}.jpg">
 <link rel="icon" href="{raiz}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{raiz}style.css">
 </head>
@@ -389,7 +409,7 @@ def construir():
 """
     portada += '<p class="paginacion">Página 1 de 1.078 (las otras 1.077 dicen lo mismo)</p>'
     (OUT / "index.html").write_text(
-        pagina("Kebabzia. Revista online para el emprendedor del kebab", portada), encoding="utf-8"
+        pagina("Kebabzia. Revista online para el emprendedor del kebab", portada, og_titulo="Todo es legal, pero lo hemos sumado"), encoding="utf-8"
     )
 
     for n, a in enumerate(ARTICULOS, start=1):
@@ -407,7 +427,7 @@ def construir():
 </div>
 </div>
 </article>"""
-        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo, n=n), encoding="utf-8")
+        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo, n=n, desc=a["entradilla"], ruta=a["slug"], og=a["slug"], og_titulo=a["titulo"], seccion=a["seccion"], tipo="article"), encoding="utf-8")
 
     sobre = """<article class="entrada">
 <h1>Aviso legal y de sátira</h1>
@@ -417,7 +437,7 @@ def construir():
 <p>Los anuncios también son de broma: las marcas no existen y no se vende nada. La foto del autor es una imagen generada de un personaje inventado.</p>
 <p>Kebabzia no tiene relación con ningún otro medio de comunicación, se llame como se llame.</p>
 </article>"""
-    (OUT / "sobre.html").write_text(pagina("Aviso legal y de sátira | Kebabzia", sobre), encoding="utf-8")
+    (OUT / "sobre.html").write_text(pagina("Aviso legal y de sátira | Kebabzia", sobre, ruta="sobre", og="sobre", og_titulo="Aviso legal y de sátira"), encoding="utf-8")
     (OUT / "404.html").write_text(
         pagina(
             "No encontrado | Kebabzia",
