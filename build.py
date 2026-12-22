@@ -14,38 +14,14 @@ SECCIONES = ["Salsas", "Inquietos", "Mostrador", "Rankings", "Emprendimiento"]
 
 ARTICULOS = [
     {
-        "slug": "revista-creada-por-una-consultora-investiga-si-un-empresario-es-independiente",
+        "slug": "del-moral-concluye-que-nada-es-ilegal-y-lo-publica-igualmente",
         "seccion": "Inquietos",
         "autor": "Iñaki Durumendi",
-        "titulo": "Una revista, una consultora y un business angel se reúnen para investigar la independencia de un empresario y solo hace falta una silla",
-        "entradilla": "La votación quedó 3 a 0. Según el acta, en la sala «se oyó una sola voz». El business angel se abstuvo por conflicto de intereses y la reunión se quedó vacía.",
+        "titulo": "José A. del Moral concluye tras una exhaustiva investigación que nada de lo que ha encontrado es ilegal y lo publica igualmente",
+        "entradilla": "El sector del kebab, que lleva décadas operando dentro de la ley, teme ser el siguiente. «Tengo todos los papeles en regla. Con eso ya te hacen un titular con pregunta», lamenta un asador.",
         "cuerpo": """
-<p><span class="lugar">GETXO.</span> La revista Gananzia, la consultora que la creó y un business angel del sector se reunieron el martes para dictaminar si un empresario vasco es lo bastante independiente. Asistieron los tres. Solo hizo falta una silla. Según el acta, que Kebabzia se ha inventado, la votación quedó 3 a 0 y en la sala «se oyó una sola voz».</p>
-<p>La sesión se complicó en el punto dos del orden del día, cuando la consultora preguntó a la revista cuánto depende de ella. La revista respondió que no lo considera una dependencia, sino una forma de cooperación. El business angel, que invierte en aquello sobre lo que la revista informa, se abstuvo por conflicto de intereses y abandonó la sala, que quedó vacía. La silla siguió deliberando sola durante once minutos.</p>
-<p>Para entender quién es quién, Kebabzia ha acudido a la única fuente disponible, el aviso legal de la propia revista:</p>
-<table>
-<caption>Relaciones documentadas de Gananzia con Gananzia</caption>
-<thead><tr><th>Concepto</th><th>Fuente</th><th>Quién</th></tr></thead>
-<tbody>
-<tr><td>Empresa que creó la revista</td><td>Aviso legal</td><td>Alianzo, una consultora</td></tr>
-<tr><td>Socio director de esa consultora</td><td>Ficha de autor</td><td>José A. del Moral</td></tr>
-<tr><td>Autor del artículo sobre la independencia ajena</td><td>Firma</td><td>José A. del Moral</td></tr>
-<tr><td>Business angel en el sector sobre el que informa</td><td>Ficha de autor</td><td>José A. del Moral</td></tr>
-<tr><td>Firmas en las diez últimas noticias de portada</td><td>Portada</td><td>José A. del Moral (9)</td></tr>
-<tr><td>Persona a la que hay que escribir para quejarse</td><td>Aviso legal</td><td>«Zuzendaria»</td></tr>
-<tr><td>Sillas</td><td>Acta</td><td>1</td></tr>
-</tbody>
-<tfoot><tr><td colspan="2">Total de personas</td><td>1</td></tr></tfoot>
-</table>
-<p class="fuente">Fuente: aviso legal, portada y fichas de autor de Gananzia, consultados el 22 de diciembre de 2026. Selección no exhaustiva. Personas redondeadas a la unidad. La silla es inventada.</p>
-<p>En todas las adjudicaciones concurrió un único licitador. Las firmas se otorgaron por procedimiento abierto, como impone ser el único.</p>
-<p>El dictamen aprobado reprocha al empresario que una entrevista suya con un político «tenía bastante más de acto de campaña que de entrevista periodística». La consultora votó a favor con entusiasmo, pese a que en 2014 celebró su décimo aniversario en su propia revista con un vídeo protagonizado por «algunos amigos emprendedores». Preguntada por la diferencia, la revista se remitió a la consultora, la consultora a la revista, y la silla giró sobre sí misma.</p>
-<p>Los tres asistentes sumaron después 1,15 millones en contratos de un tercero y 264.341 euros en subvenciones de ese mismo tercero. Cuando alguien propuso sumar también los de la consultora, se comprobó que en la sala no había más papel, que la calculadora no tenía pilas y que eran las siete.</p>
-<p>Kebabzia ha enviado tres cuestionarios, uno a cada interesado. Los tres han llegado al mismo buzón. No esperamos respuesta: somos una web de broma y, en cualquier caso, quien tendría que contestar está escribiendo la décima noticia del día.</p>
-<p>Nada de lo anterior es irregular. Fundar una revista es legal, dirigir la empresa que la fundó es legal, invertir en startups es legal y escribir sobre startups es legal. Hacerlo todo a la vez, sentado, tampoco es ilegal. Kebabzia lo publica porque es exactamente lo que Gananzia habría hecho con cualquier otro.</p>
-<p>La pregunta es si estamos ante un medio de comunicación que tiene una consultora, ante una consultora que tiene un medio de comunicación o ante una silla que los tiene a los dos. Sus próximos artículos ayudarán a despejar esa incógnita.</p>
-<p>Al cierre de esta edición, la tabla de nueve contratos se había sumado a sí misma por tercera vez, había obtenido una cifra distinta a las dos anteriores y preparaba ya un titular con pregunta.</p>
-<p class="nota"><strong>Esto es sátira.</strong> La reunión, el acta, la votación y la silla son inventados. Los datos de la tabla y las cifras proceden del aviso legal, la portada, las fichas de autor y los artículos de Gananzia que se citan (<a href="https://gananzia.com/esta-el-emprendedor-jeltzale-elbio-nielsen-cambiando-de-chaqueta/" rel="nofollow noopener">el de este martes</a> y uno de 2014), consultados el 22 de diciembre de 2026, y las dos frases entre comillas angulares atribuidas a esos textos son literales. Kebabzia no atribuye ninguna irregularidad a Gananzia, a Alianzo ni a José A. del Moral, que no ha escrito, dicho ni aprobado nada de lo que aparece aquí.</p>
+<p><span class="lugar">GETXO.</span> Tras cotejar boletines oficiales, registros mercantiles y dos vídeos de YouTube, el periodista de Gananzia José A. del Moral concluyó el martes que nada de lo que ha encontrado es ilegal y lo publicó igualmente, en una pieza de 1.455 palabras y dos tablas. El texto, que deja constancia de que los contratos examinados se adjudicaron «como impone la ley» y de que lo sucedido es «algo perfectamente saludable», ha sido recibido con inquietud en el sector del kebab, que lleva décadas operando dentro de la legalidad y teme ser el siguiente. «Yo tengo todos los papeles en regla. La licencia, sanidad, el extintor revisado. Con eso ya te hacen un titular con pregunta», declaró Aitor Durumbide, de 51 años, presidente de la Asociación de Asadores Verticales de Bizkaia, añadiendo que varios asociados han empezado a cometer pequeñas irregularidades, como cobrar la salsa aparte, con la esperanza de pasar desapercibidos. «Mi prima Itziar Falafelaga pagó el IVA el día 20, que es cuando toca. Dice que desde entonces hay un señor apuntándolo en una tabla». Según la catedrática de Salsas Comparadas Miren Shawarmendia, no se trata de un caso aislado: en otra pieza reciente, la revista estableció que la actividad de una asociación era «perfectamente compatible» con la ley y a continuación le dedicó una pregunta. «El patrón es claro. Primero certifican que todo está bien y luego siguen escribiendo. Nosotros, cuando el pan está bien, lo sacamos», explicó. Al cierre de esta edición, Gananzia investigaba a un vecino de Algorta que cruzó un paso de cebra en verde, extremo que ya figura en una tabla con el total en negrita.</p>
+<p class="nota"><strong>Esto es sátira.</strong> Los asadores, la catedrática y sus declaraciones son inventados. Lo real: las tres expresiones entre comillas atribuidas a Gananzia son literales de dos artículos suyos de diciembre de 2026, y el recuento de palabras y tablas es el del <a href="https://gananzia.com/esta-el-emprendedor-jeltzale-elbio-nielsen-cambiando-de-chaqueta/" rel="nofollow noopener">publicado el día 22</a>. José A. del Moral no ha escrito, dicho ni aprobado nada de lo que aparece en Kebabzia.</p>
 """,
     },
     {
