@@ -17,10 +17,12 @@ ARTICULOS = [
         "slug": "revista-creada-por-una-consultora-investiga-si-un-empresario-es-independiente",
         "seccion": "Inquietos",
         "autor": "Iñaki Durumendi",
-        "titulo": "Revista creada por una consultora y escrita por un inversor investiga si un empresario es independiente",
-        "entradilla": "El autor del artículo, la empresa que fundó la revista, el socio director de esa empresa y el business angel son, según ha podido documentar Kebabzia, la misma persona. Nada de ello es irregular.",
+        "titulo": "Una revista, una consultora y un business angel se reúnen para investigar la independencia de un empresario y solo hace falta una silla",
+        "entradilla": "La votación quedó 3 a 0. Según el acta, en la sala «se oyó una sola voz». El business angel se abstuvo por conflicto de intereses y la reunión se quedó vacía.",
         "cuerpo": """
-<p><span class="lugar">GETXO.</span> Gananzia, la revista online para el emprendedor vasco, publicó el martes un artículo en el que se pregunta si un empresario está cambiando de chaqueta y cuánto dependen sus negocios de las administraciones. Kebabzia ha querido aplicar el mismo rigor a quien pregunta y ha localizado, tras una exhaustiva investigación en el aviso legal de la propia revista, los siguientes vínculos.</p>
+<p><span class="lugar">GETXO.</span> La revista Gananzia, la consultora que la creó y un business angel del sector se reunieron el martes para dictaminar si un empresario vasco es lo bastante independiente. Asistieron los tres. Solo hizo falta una silla. Según el acta, que Kebabzia se ha inventado, la votación quedó 3 a 0 y en la sala «se oyó una sola voz».</p>
+<p>La sesión se complicó en el punto dos del orden del día, cuando la consultora preguntó a la revista cuánto depende de ella. La revista respondió que no lo considera una dependencia, sino una forma de cooperación. El business angel, que invierte en aquello sobre lo que la revista informa, se abstuvo por conflicto de intereses y abandonó la sala, que quedó vacía. La silla siguió deliberando sola durante once minutos.</p>
+<p>Para entender quién es quién, Kebabzia ha acudido a la única fuente disponible, el aviso legal de la propia revista:</p>
 <table>
 <caption>Relaciones documentadas de Gananzia con Gananzia</caption>
 <thead><tr><th>Concepto</th><th>Fuente</th><th>Quién</th></tr></thead>
@@ -31,18 +33,19 @@ ARTICULOS = [
 <tr><td>Business angel en el sector sobre el que informa</td><td>Ficha de autor</td><td>José A. del Moral</td></tr>
 <tr><td>Firmas en las diez últimas noticias de portada</td><td>Portada</td><td>José A. del Moral (9)</td></tr>
 <tr><td>Persona a la que hay que escribir para quejarse</td><td>Aviso legal</td><td>«Zuzendaria»</td></tr>
+<tr><td>Sillas</td><td>Acta</td><td>1</td></tr>
 </tbody>
 <tfoot><tr><td colspan="2">Total de personas</td><td>1</td></tr></tfoot>
 </table>
-<p class="fuente">Fuente: aviso legal, portada y fichas de autor de Gananzia, consultados el 22 de diciembre de 2026. Selección no exhaustiva. Personas redondeadas a la unidad.</p>
+<p class="fuente">Fuente: aviso legal, portada y fichas de autor de Gananzia, consultados el 22 de diciembre de 2026. Selección no exhaustiva. Personas redondeadas a la unidad. La silla es inventada.</p>
 <p>En todas las adjudicaciones concurrió un único licitador. Las firmas se otorgaron por procedimiento abierto, como impone ser el único.</p>
-<p>La dimensión económica de esta historia adquiere especial interés por el propio texto. En él se reprocha al empresario que una entrevista suya con un político «tenía bastante más de acto de campaña que de entrevista periodística». Kebabzia ha localizado en la hemeroteca de Gananzia una pieza de 2014 en la que la consultora celebra su décimo aniversario en su propia revista con un vídeo protagonizado por «algunos amigos emprendedores». Tenía bastante más de vídeo de empresa que de periodismo. Naturalmente, que una consultora se felicite en su revista es algo perfectamente saludable. Lo que llama la atención es que luego pregunte por la independencia de los demás.</p>
-<p>No es el único antecedente. En 2024, la revista se preguntó en un titular si hacen falta ayudas públicas para crear startups, y puso como ejemplo de que no a una empresa a cuyo fundador, según el mismo texto, «enseñamos en Alianzo». En diciembre lleva sumados 1,15 millones en contratos de un tercero y 264.341 euros en subvenciones de ese mismo tercero. De las relaciones comerciales de la consultora que creó la revista, Kebabzia no ha podido documentar ninguna suma, principalmente porque nadie ha hecho la tabla.</p>
-<p>Preguntado por este medio cuánto depende una revista de la consultora que la creó, este medio se ha respondido que no lo considera una dependencia, sino una forma de cooperación.</p>
-<p>Nada de lo anterior es irregular. Fundar una revista es legal, dirigir la empresa que la fundó es legal, invertir en startups es legal y escribir sobre startups es legal. Hacerlo todo a la vez tampoco es ilegal. Kebabzia lo publica porque es exactamente lo que Gananzia habría hecho con cualquier otro.</p>
-<p>Del Moral está en su derecho de examinar la independencia de los empresarios vascos. Lo que sorprende es la velocidad con la que se salta la primera fila de la tabla. La pregunta es si estamos ante un medio de comunicación que tiene una consultora o ante una consultora que tiene un medio de comunicación. Sus próximos artículos ayudarán a despejar esa incógnita.</p>
-<p>El resto de esta investigación es solo para socios suscriptores de Kebabzia. Kebabzia no tiene socios suscriptores.</p>
-<p class="nota"><strong>Esto es sátira.</strong> Los datos sobre Gananzia proceden de su aviso legal, su portada, las fichas de autor y los artículos que se citan (<a href="https://gananzia.com/esta-el-emprendedor-jeltzale-elbio-nielsen-cambiando-de-chaqueta/" rel="nofollow noopener">el de este martes</a>, uno de 2014 y otro de 2024), consultados el 22 de diciembre de 2026. Las frases entre comillas son literales de esos textos. Kebabzia no atribuye ninguna irregularidad a Gananzia, a Alianzo ni a José A. del Moral, que no ha escrito, dicho ni aprobado nada de lo que aparece aquí.</p>
+<p>El dictamen aprobado reprocha al empresario que una entrevista suya con un político «tenía bastante más de acto de campaña que de entrevista periodística». La consultora votó a favor con entusiasmo, pese a que en 2014 celebró su décimo aniversario en su propia revista con un vídeo protagonizado por «algunos amigos emprendedores». Preguntada por la diferencia, la revista se remitió a la consultora, la consultora a la revista, y la silla giró sobre sí misma.</p>
+<p>Los tres asistentes sumaron después 1,15 millones en contratos de un tercero y 264.341 euros en subvenciones de ese mismo tercero. Cuando alguien propuso sumar también los de la consultora, se comprobó que en la sala no había más papel, que la calculadora no tenía pilas y que eran las siete.</p>
+<p>Kebabzia ha enviado tres cuestionarios, uno a cada interesado. Los tres han llegado al mismo buzón. No esperamos respuesta: somos una web de broma y, en cualquier caso, quien tendría que contestar está escribiendo la décima noticia del día.</p>
+<p>Nada de lo anterior es irregular. Fundar una revista es legal, dirigir la empresa que la fundó es legal, invertir en startups es legal y escribir sobre startups es legal. Hacerlo todo a la vez, sentado, tampoco es ilegal. Kebabzia lo publica porque es exactamente lo que Gananzia habría hecho con cualquier otro.</p>
+<p>La pregunta es si estamos ante un medio de comunicación que tiene una consultora, ante una consultora que tiene un medio de comunicación o ante una silla que los tiene a los dos. Sus próximos artículos ayudarán a despejar esa incógnita.</p>
+<p>Al cierre de esta edición, la tabla de nueve contratos se había sumado a sí misma por tercera vez, había obtenido una cifra distinta a las dos anteriores y preparaba ya un titular con pregunta.</p>
+<p class="nota"><strong>Esto es sátira.</strong> La reunión, el acta, la votación y la silla son inventados. Los datos de la tabla y las cifras proceden del aviso legal, la portada, las fichas de autor y los artículos de Gananzia que se citan (<a href="https://gananzia.com/esta-el-emprendedor-jeltzale-elbio-nielsen-cambiando-de-chaqueta/" rel="nofollow noopener">el de este martes</a> y uno de 2014), consultados el 22 de diciembre de 2026, y las dos frases entre comillas angulares atribuidas a esos textos son literales. Kebabzia no atribuye ninguna irregularidad a Gananzia, a Alianzo ni a José A. del Moral, que no ha escrito, dicho ni aprobado nada de lo que aparece aquí.</p>
 """,
     },
     {
