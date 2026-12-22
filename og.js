@@ -40,7 +40,7 @@ h1{font-weight:700;line-height:1.1;letter-spacing:-1px}
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
   for (const f of fs.readdirSync(pub).filter((x) => x.endsWith(".html") && x !== "404.html")) {
     const html = fs.readFileSync(path.join(pub, f), "utf8");
-    const img = meta(html, "og:image").split("/").pop();
+    const img = meta(html, "og:image").split("/").pop().split("?")[0];
     const hero = meta(html, "kebabzia:hero");
     const foto = hero ? "data:image/jpeg;base64," + fs.readFileSync(path.join(__dirname, "static", hero)).toString("base64") : "";
     await page.setContent(plantilla(meta(html, "article:section"), meta(html, "og:title"), foto));
