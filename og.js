@@ -11,7 +11,7 @@ const meta = (html, prop) => {
   return m ? des(m[1]) : "";
 };
 
-const plantilla = (seccion, titulo, foto) => `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+const plantilla = (seccion, titulo, foto, rotulo) => `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
 *{box-sizing:border-box;margin:0}
 body{width:1200px;height:630px;background:#fbf6ec;color:#1d1a16;font-family:Georgia,"Times New Roman",serif;display:flex;flex-direction:column}
 .aviso{background:#b3261e;color:#fff;font:700 20px/1 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:12px}
@@ -30,7 +30,7 @@ h1{font-weight:700;line-height:1.1;letter-spacing:-1px}
 </style></head><body>
 <div class="aviso">Sátira</div>
 <div class="cab"><div class="logo"><b>K</b>ebabzia</div><div class="lema">Revista online para el emprendedor del kebab</div></div>
-<div class="fila"><div class="cuerpo"><div class="sec">${esc(seccion)}</div><h1 id="t">${esc(titulo)}</h1></div>${foto ? `<div class="marcofoto"><img src="${foto}"><span>Personaje ficticio. Imagen generada.</span></div>` : ""}</div>
+<div class="fila"><div class="cuerpo"><div class="sec">${esc(seccion)}</div><h1 id="t">${esc(titulo)}</h1></div>${foto ? `<div class="marcofoto"><img src="${foto}"><span>${rotulo}</span></div>` : ""}</div>
 <div class="pie"><span>kebabzia.com</span><span>«Todo es legal, pero lo hemos sumado»</span></div>
 </body></html>`;
 
@@ -42,8 +42,9 @@ h1{font-weight:700;line-height:1.1;letter-spacing:-1px}
     const html = fs.readFileSync(path.join(pub, f), "utf8");
     const img = meta(html, "og:image").split("/").pop().split("?")[0];
     const hero = meta(html, "kebabzia:hero");
+    const rotulo = /ficticio/.test(html.match(/<figcaption>(.*?)<\/figcaption>/)?.[1] || "") ? "Personaje ficticio. Imagen generada." : "Imagen generada.";
     const foto = hero ? "data:image/jpeg;base64," + fs.readFileSync(path.join(__dirname, "static", hero)).toString("base64") : "";
-    await page.setContent(plantilla(meta(html, "article:section"), meta(html, "og:title"), foto));
+    await page.setContent(plantilla(meta(html, "article:section"), meta(html, "og:title"), foto, rotulo));
     // Ajusta el cuerpo del titular al hueco disponible.
     await page.evaluate(() => {
       const t = document.getElementById("t");

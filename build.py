@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Genera el sitio estatico de Kebabzia en ./public (sin dependencias)."""
-import base64
+import hashlib
 import html
 import json
 import pathlib
 import shutil
+
+from fotos import FOTOS, archivo
 
 from articulos import NUEVOS
 
@@ -21,7 +23,6 @@ ARTICULOS = [
         "autor": "Iñaki Durumendi",
         "titulo": "José A. del Moral concluye tras una exhaustiva investigación que nada de lo que ha encontrado es ilegal y lo publica igualmente",
         "imagen": "hero-asador-doner.jpg",
-        "og_v": "2",
         "pie": "Aitor Durumbide, personaje ficticio, corta döner con todos los papeles en regla. Imagen generada.",
         "entradilla": "El sector del kebab, que lleva décadas operando dentro de la ley, teme ser el siguiente. «Tengo todos los papeles en regla. Con eso ya te hacen un titular con pregunta», lamenta un asador.",
         "cuerpo": """
@@ -238,7 +239,6 @@ RANKINGS = [
 
 WORKER = """// Generado por build.py. No editar a mano.
 const ARCHIVOS = __ARCHIVOS__;
-const BINARIOS = __BINARIOS__;
 const TIPOS = { html: "text/html; charset=utf-8", css: "text/css; charset=utf-8", svg: "image/svg+xml" };
 
 function responder(ruta, status) {
@@ -254,7 +254,7 @@ function responder(ruta, status) {
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     const url = new URL(request.url);
     if (url.hostname.startsWith("www.")) {
       url.hostname = url.hostname.slice(4);
@@ -262,9 +262,13 @@ export default {
     }
     let ruta = decodeURIComponent(url.pathname);
     if (ruta.endsWith("/")) ruta += "index.html";
-    if (BINARIOS[ruta] !== undefined) {
-      const bytes = Uint8Array.from(atob(BINARIOS[ruta]), (c) => c.charCodeAt(0));
-      return new Response(bytes, { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400" } });
+    if (ruta.endsWith(".jpg")) {
+      // Las imágenes no van embebidas: las sirve Cloudflare desde public/ (ver "assets" en wrangler.jsonc).
+      const r = await env.ASSETS.fetch(new Request(url, request));
+      if (r.status === 404) return responder("/404.html", 404);
+      const h = new Headers(r.headers);
+      if (r.ok) h.set("cache-control", "public, max-age=86400");
+      return new Response(r.body, { status: r.status, headers: h });
     }
     if (ARCHIVOS[ruta] !== undefined) return responder(ruta, 200);
     if (ARCHIVOS[ruta + ".html"] !== undefined) return responder(ruta + ".html", 200);
@@ -360,6 +364,25 @@ def pagina(titulo, contenido, raiz="", n=0, desc=DESC, ruta="", og="portada", og
 """
 
 
+def version(nombre):
+    """Huella de la imagen, para que navegadores y redes no sirvan una copia antigua."""
+    f = ROOT / "static" / nombre
+    return hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else ""
+
+
+def con_foto(a):
+    if not a.get("imagen") and a["slug"] in FOTOS:
+        a["imagen"] = archivo(a["slug"])
+        a["pie"] = FOTOS[a["slug"]][0] + " Imagen generada."
+    return a
+
+
+def img(a, clase="", perezosa=False):
+    clase = f' class="{clase}"' if clase else ""
+    perezosa = ' loading="lazy"' if perezosa else ""
+    return f'<img{clase} src="{a["imagen"]}?v={version(a["imagen"])}" width="1200" height="960" alt="{e(a["pie"])}"{perezosa}>'
+
+
 def meta(a):
     return f'<p class="meta">{e(a["autor"])} | {FECHA} | <span class="etiqueta">{e(a["seccion"])}</span> | No hay comentarios (los borramos)</p>'
 
@@ -371,12 +394,14 @@ def construir():
     for f in (ROOT / "static").iterdir():
         shutil.copy(f, OUT / f.name)
 
+    for a in ARTICULOS:
+        con_foto(a)
     principal, resto = ARTICULOS[0], ARTICULOS[1:]
     portada = f"""<article class="principal" id="{e(principal['seccion'].lower())}">
 <span class="etiqueta">{e(principal['seccion'])}</span>
 <h1><a href="{principal['slug']}.html">{e(principal['titulo'])}</a></h1>
 {meta(principal)}
-{f'<a href="{principal["slug"]}.html"><img class="foto" src="{principal["imagen"]}" width="1200" height="960" alt="{e(principal["pie"])}"></a>' if principal.get("imagen") else ""}
+{f'<a href="{principal["slug"]}.html">{img(principal, "foto")}</a>' if principal.get("imagen") else ""}
 <p class="entradilla">{e(principal['entradilla'])}</p>
 <a class="mas" href="{principal['slug']}.html">Leer más</a>
 </article>
@@ -390,6 +415,7 @@ def construir():
         ancla = f' id="{e(sec)}"' if sec not in vistos else ""
         vistos.add(sec)
         portada += f"""<article class="tarjeta"{ancla}>
+{f'<a href="{a["slug"]}.html">{img(a, "foto", True)}</a>' if a.get("imagen") else ""}
 <span class="etiqueta">{e(a['seccion'])}</span>
 <h3><a href="{a['slug']}.html">{e(a['titulo'])}</a></h3>
 {meta(a)}
@@ -405,7 +431,7 @@ def construir():
     for n, a in enumerate(ARTICULOS, start=1):
         figura = ""
         if a.get("imagen"):
-            figura = f'<figure><img src="{a["imagen"]}" width="1200" height="960" alt="{e(a["pie"])}"><figcaption>{e(a["pie"])}</figcaption></figure>'
+            figura = f'<figure>{img(a)}<figcaption>{e(a["pie"])}</figcaption></figure>'
         cuerpo = f"""<article class="entrada">
 <span class="etiqueta">{e(a['seccion'])}</span>
 <h1>{e(a['titulo'])}</h1>
@@ -421,14 +447,14 @@ def construir():
 </div>
 </div>
 </article>"""
-        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo, n=n, desc=a["entradilla"], ruta=a["slug"], og=a["slug"], og_titulo=a["titulo"], seccion=a["seccion"], tipo="article", hero=a.get("imagen", ""), og_v=a.get("og_v", "")), encoding="utf-8")
+        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo, n=n, desc=a["entradilla"], ruta=a["slug"], og=a["slug"], og_titulo=a["titulo"], seccion=a["seccion"], tipo="article", hero=a.get("imagen", ""), og_v=version(f"og-{a['slug']}.jpg")), encoding="utf-8")
 
     sobre = """<article class="entrada">
 <h1>Aviso legal y de sátira</h1>
 <p>Kebabzia es una web de humor. Publica ficción satírica en la tradición de las revistas de parodia informativa: titulares solemnes para hechos absurdos.</p>
 <p>Todo lo que aparece aquí es inventado: las personas, las citas, las cifras, las tablas, los tiques y el Döner Abando. Ninguna noticia debe leerse como información. Los personajes son inventados, con una excepción: cuando una pieza cita por su nombre a un medio o a un periodista, lo hace para parodiar lo que ha publicado, lo indica al pie y no le atribuye declaraciones.</p>
 <p>Lo que sí parodiamos son costumbres del periodismo económico local: el titular con pregunta, la tabla con total en negrita y la frase «está en su derecho, pero».</p>
-<p>Los anuncios también son de broma: las marcas no existen y no se vende nada. La foto del autor es una imagen generada de un personaje inventado.</p>
+<p>Los anuncios también son de broma: las marcas no existen y no se vende nada. Las fotos son imágenes generadas de personajes inventados.</p>
 <p>Kebabzia no tiene relación con ningún otro medio de comunicación, se llame como se llame.</p>
 </article>"""
     (OUT / "sobre.html").write_text(pagina("Aviso legal y de sátira | Kebabzia", sobre, ruta="sobre", og="sobre", og_titulo="Aviso legal y de sátira"), encoding="utf-8")
@@ -443,8 +469,7 @@ def construir():
     # Worker con el sitio embebido (se despliega con `npx wrangler deploy`)
     todos = sorted(OUT.iterdir())
     archivos = {"/" + f.name: f.read_text(encoding="utf-8") for f in todos if f.suffix != ".jpg"}
-    binarios = {"/" + f.name: base64.b64encode(f.read_bytes()).decode() for f in todos if f.suffix == ".jpg"}
-    js = WORKER.replace("__ARCHIVOS__", json.dumps(archivos, ensure_ascii=False)).replace("__BINARIOS__", json.dumps(binarios))
+    js = WORKER.replace("__ARCHIVOS__", json.dumps(archivos, ensure_ascii=False))
     (ROOT / "worker.js").write_text(js, encoding="utf-8")
     print(f"{len(todos)} archivos en {OUT} y worker.js")
 

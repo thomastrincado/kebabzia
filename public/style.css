@@ -74,3 +74,6 @@ figure{margin:0 0 1.4em}
 figure img,.foto{display:block;width:100%;height:auto}
 .foto{margin:6px 0 16px}
 figcaption{font:13px/1.4 system-ui,sans-serif;color:var(--gris);padding-top:6px}
+.tarjeta{display:flow-root;padding-left:252px}
+.tarjeta .foto{float:left;width:230px;margin:4px 0 6px -252px}
+@media (max-width:620px){.tarjeta{padding-left:0}.tarjeta .foto{float:none;width:100%;margin:0 0 14px}}
