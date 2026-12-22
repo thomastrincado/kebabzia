@@ -70,3 +70,7 @@ main .anuncio.horizontal{margin:22px 0 0}
 .dicc td:first-child{font-family:Georgia,serif;font-size:16px;width:52%}
 .dicc td:last-child{font-weight:600}
 @media (max-width:700px){td:last-child,th:last-child{white-space:normal}th,td{padding:8px 6px}table{font-size:14px}}
+figure{margin:0 0 1.4em}
+figure img,.foto{display:block;width:100%;height:auto}
+.foto{margin:6px 0 16px}
+figcaption{font:13px/1.4 system-ui,sans-serif;color:var(--gris);padding-top:6px}

@@ -18,6 +18,8 @@ ARTICULOS = [
         "seccion": "Inquietos",
         "autor": "Iñaki Durumendi",
         "titulo": "José A. del Moral concluye tras una exhaustiva investigación que nada de lo que ha encontrado es ilegal y lo publica igualmente",
+        "imagen": "hero-asador.jpg",
+        "pie": "Aitor Durumbide, personaje ficticio, muestra sus papeles en regla. Imagen generada.",
         "entradilla": "El sector del kebab, que lleva décadas operando dentro de la ley, teme ser el siguiente. «Tengo todos los papeles en regla. Con eso ya te hacen un titular con pregunta», lamenta un asador.",
         "cuerpo": """
 <p><span class="lugar">GETXO.</span> Tras cotejar boletines oficiales, registros mercantiles y dos vídeos de YouTube, el periodista de Gananzia José A. del Moral concluyó el martes que nada de lo que ha encontrado es ilegal y lo publicó igualmente, en una pieza de 1.455 palabras y dos tablas. El texto, que deja constancia de que los contratos examinados se adjudicaron «como impone la ley» y de que lo sucedido es «algo perfectamente saludable», ha sido recibido con inquietud en el sector del kebab, que lleva décadas operando dentro de la legalidad y teme ser el siguiente. «Yo tengo todos los papeles en regla. La licencia, sanidad, el extintor revisado. Con eso ya te hacen un titular con pregunta», declaró Aitor Durumbide, de 51 años, presidente de la Asociación de Asadores Verticales de Bizkaia, añadiendo que varios asociados han empezado a cometer pequeñas irregularidades, como cobrar la salsa aparte, con la esperanza de pasar desapercibidos. «Mi prima Itziar Falafelaga pagó el IVA el día 20, que es cuando toca. Dice que desde entonces hay un señor apuntándolo en una tabla». Según la catedrática de Salsas Comparadas Miren Shawarmendia, no se trata de un caso aislado: en otra pieza reciente, la revista estableció que la actividad de una asociación era «perfectamente compatible» con la ley y a continuación le dedicó una pregunta. «El patrón es claro. Primero certifican que todo está bien y luego siguen escribiendo. Nosotros, cuando el pan está bien, lo sacamos», explicó. Al cierre de esta edición, Gananzia investigaba a un vecino de Algorta que cruzó un paso de cebra en verde, extremo que ya figura en una tabla con el total en negrita.</p>
@@ -283,7 +285,7 @@ SITIO = "https://kebabzia.com"
 DESC = "Kebabzia, revista online satírica para el emprendedor del kebab. Todo lo publicado es ficción humorística."
 
 
-def pagina(titulo, contenido, raiz="", n=0, desc=DESC, ruta="", og="portada", og_titulo=None, seccion="Sátira", tipo="website"):
+def pagina(titulo, contenido, raiz="", n=0, desc=DESC, ruta="", og="portada", og_titulo=None, seccion="Sátira", tipo="website", hero=""):
     nav = "".join(f'<a href="{raiz}index.html#{e(s.lower())}">{e(s)}</a>' for s in SECCIONES)
     ultimos = "".join(
         f'<li><a href="{raiz}{a["slug"]}.html">{e(a["titulo"])}</a></li>' for a in ARTICULOS[:5]
@@ -311,6 +313,7 @@ def pagina(titulo, contenido, raiz="", n=0, desc=DESC, ruta="", og="portada", og
 <meta property="og:image" content="{SITIO}/og-{og}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="kebabzia:hero" content="{hero}">
 <meta property="og:image:alt" content="{e(og_titulo or titulo)}. Kebabzia, sátira.">
 <meta property="article:section" content="{e(seccion)}">
 <meta name="twitter:card" content="summary_large_image">
@@ -366,6 +369,7 @@ def construir():
 <span class="etiqueta">{e(principal['seccion'])}</span>
 <h1><a href="{principal['slug']}.html">{e(principal['titulo'])}</a></h1>
 {meta(principal)}
+{f'<a href="{principal["slug"]}.html"><img class="foto" src="{principal["imagen"]}" width="1200" height="686" alt="{e(principal["pie"])}"></a>' if principal.get("imagen") else ""}
 <p class="entradilla">{e(principal['entradilla'])}</p>
 <a class="mas" href="{principal['slug']}.html">Leer más</a>
 </article>
@@ -392,11 +396,15 @@ def construir():
     )
 
     for n, a in enumerate(ARTICULOS, start=1):
+        figura = ""
+        if a.get("imagen"):
+            figura = f'<figure><img src="{a["imagen"]}" width="1200" height="686" alt="{e(a["pie"])}"><figcaption>{e(a["pie"])}</figcaption></figure>'
         cuerpo = f"""<article class="entrada">
 <span class="etiqueta">{e(a['seccion'])}</span>
 <h1>{e(a['titulo'])}</h1>
 {meta(a)}
 <p class="entradilla">{e(a['entradilla'])}</p>
+{figura}
 {a['cuerpo']}
 <div class="autor">
 <img src="autor.jpg" width="120" height="120" alt="Retrato del personaje ficticio Iñaki Durumendi: un hombre con txapela cuya cara queda tapada por la cinta de papel de una calculadora" loading="lazy">
@@ -406,7 +414,7 @@ def construir():
 </div>
 </div>
 </article>"""
-        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo, n=n, desc=a["entradilla"], ruta=a["slug"], og=a["slug"], og_titulo=a["titulo"], seccion=a["seccion"], tipo="article"), encoding="utf-8")
+        (OUT / f"{a['slug']}.html").write_text(pagina(a["titulo"] + " | Kebabzia", cuerpo, n=n, desc=a["entradilla"], ruta=a["slug"], og=a["slug"], og_titulo=a["titulo"], seccion=a["seccion"], tipo="article", hero=a.get("imagen", "")), encoding="utf-8")
 
     sobre = """<article class="entrada">
 <h1>Aviso legal y de sátira</h1>
