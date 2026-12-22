@@ -6,6 +6,8 @@ import json
 import pathlib
 import shutil
 
+from articulos import NUEVOS
+
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "public"
 FECHA = "22 diciembre 2026"
@@ -209,6 +211,9 @@ ARTICULOS = [
     },
 ]
 
+# Orden de portada: pieza principal, diccionario, tanda nueva y resto.
+ARTICULOS[2:2] = NUEVOS
+
 ANUNCIOS = [
     ("Sirimiri Premium", "La lluvia de siempre, ahora por suscripción. Plan Básico: calabobos. Plan Pro: te moja también por dentro.", "Empápate"),
     ("Cuadrilla Ventures", "Convertimos tu cuadrilla en una startup. Ronda pre-pote abierta. Valoración actual: seis zuritos.", "Haz tu pitch en la barra"),
@@ -324,7 +329,7 @@ def pagina(titulo, contenido, raiz="", n=0, desc=DESC, ruta="", og="portada", og
 <link rel="stylesheet" href="{raiz}style.css">
 </head>
 <body>
-<div class="aviso">Sátira. Todo lo que se publica aquí es inventado. <a href="{raiz}sobre.html">Más información</a></div>
+<div class="aviso">Sátira. Esto es humor, no información. <a href="{raiz}sobre.html">Más información</a></div>
 <header class="cabecera">
 <a class="logo" href="{raiz}index.html"><span class="logo-k">K</span>ebabzia</a>
 <p class="lema">Revista online para el emprendedor del kebab</p>
@@ -377,8 +382,8 @@ def construir():
 """
     vistos = {principal["seccion"].lower()}
     for i, a in enumerate(resto):
-        if i in (3, 7):
-            portada += anuncio(i + 1, "horizontal")
+        if i and i % 4 == 3:
+            portada += anuncio(i // 4 + 1, "horizontal")
         sec = a["seccion"].lower()
         ancla = f' id="{e(sec)}"' if sec not in vistos else ""
         vistos.add(sec)
