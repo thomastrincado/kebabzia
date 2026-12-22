@@ -14,36 +14,62 @@ SECCIONES = ["Salsas", "Inquietos", "Mostrador", "Rankings", "Emprendimiento"]
 
 ARTICULOS = [
     {
-        "slug": "esta-el-periodista-de-gananzia-sumando-demasiado",
+        "slug": "revista-creada-por-una-consultora-investiga-si-un-empresario-es-independiente",
         "seccion": "Inquietos",
         "autor": "Iñaki Durumendi",
-        "titulo": "¿Está el periodista José A. del Moral sumando demasiado?",
-        "entradilla": "El periodista de Gananzia firmó nueve de las diez últimas noticias de su portada en 48 horas. Una de ellas contiene dos tablas, dieciséis filas y dos totales en negrita. Kebabzia le aplica su propio método.",
+        "titulo": "Revista creada por una consultora y escrita por un inversor investiga si un empresario es independiente",
+        "entradilla": "El autor del artículo, la empresa que fundó la revista, el socio director de esa empresa y el business angel son, según ha podido documentar Kebabzia, la misma persona. Nada de ello es irregular.",
         "cuerpo": """
-<p><span class="lugar">BILBAO.</span> Antes de publicar el martes un artículo titulado con una pregunta, el periodista José A. del Moral ya había firmado otras ocho noticias en la portada de Gananzia, la revista online para el emprendedor vasco. Así se desprende de una exhaustiva investigación de Kebabzia, consistente en abrir la portada y contar.</p>
-<p>Solo diez piezas que ha podido documentar este medio, publicadas entre el 21 y el 22 de diciembre, arrojan nueve firmas de Del Moral, al margen de los rankings, pero el archivo de la revista supera las 1.078 páginas.</p>
+<p><span class="lugar">GETXO.</span> Gananzia, la revista online para el emprendedor vasco, publicó el martes un artículo en el que se pregunta si un empresario está cambiando de chaqueta y cuánto dependen sus negocios de las administraciones. Kebabzia ha querido aplicar el mismo rigor a quien pregunta y ha localizado, tras una exhaustiva investigación en el aviso legal de la propia revista, los siguientes vínculos.</p>
 <table>
-<caption>Noticias adjudicadas a José A. del Moral (21 y 22 de diciembre)</caption>
-<thead><tr><th>Sección</th><th>Medio</th><th>Firmas</th></tr></thead>
+<caption>Relaciones documentadas de Gananzia con Gananzia</caption>
+<thead><tr><th>Concepto</th><th>Fuente</th><th>Quién</th></tr></thead>
 <tbody>
-<tr><td>Emprendimiento</td><td>Gananzia</td><td>3</td></tr>
-<tr><td>Política</td><td>Gananzia</td><td>2</td></tr>
-<tr><td>Finanzas/Inversión</td><td>Gananzia</td><td>2</td></tr>
-<tr><td>Industria</td><td>Gananzia</td><td>1</td></tr>
-<tr><td>Inmobiliario/Distribución</td><td>Gananzia</td><td>1</td></tr>
+<tr><td>Empresa que creó la revista</td><td>Aviso legal</td><td>Alianzo, una consultora</td></tr>
+<tr><td>Socio director de esa consultora</td><td>Ficha de autor</td><td>José A. del Moral</td></tr>
+<tr><td>Autor del artículo sobre la independencia ajena</td><td>Firma</td><td>José A. del Moral</td></tr>
+<tr><td>Business angel en el sector sobre el que informa</td><td>Ficha de autor</td><td>José A. del Moral</td></tr>
+<tr><td>Firmas en las diez últimas noticias de portada</td><td>Portada</td><td>José A. del Moral (9)</td></tr>
+<tr><td>Persona a la que hay que escribir para quejarse</td><td>Aviso legal</td><td>«Zuzendaria»</td></tr>
 </tbody>
-<tfoot><tr><td colspan="2">Total</td><td>9</td></tr></tfoot>
+<tfoot><tr><td colspan="2">Total de personas</td><td>1</td></tr></tfoot>
 </table>
-<p class="fuente">Fuente: portada de Gananzia consultada el 22 de diciembre de 2026. Selección no exhaustiva. Firmas redondeadas a la unidad, excluidos los rankings.</p>
-<p>En la décima noticia concurrió otro firmante. Todas las piezas se publicaron por procedimiento abierto, como impone internet.</p>
-<p>La dimensión aritmética de esta historia adquiere especial interés por la pieza más reciente. En ella, Del Moral se pregunta si un emprendedor está cambiando de chaqueta y, para responderse, suma nueve contratos públicos en una tabla y siete subvenciones en otra. El texto precisa que los contratos se adjudicaron como impone la ley. Después continúa.</p>
-<p>Kebabzia ha identificado en ese artículo dieciséis filas, dos totales en negrita, dos «selección no exhaustiva» y una incógnita que, según su último párrafo, despejarán los próximos movimientos del interesado. Dos de los diez titulares de la portada son preguntas. Ninguna ha sido contestada.</p>
-<p>«Yo solo sumo lo que me ponen delante», declaró la función Autosuma, única fuente que ha accedido a hablar con este medio, antes de añadir que nadie le preguntó si los sumandos tenían algo que ver entre sí.</p>
-<p>No es la única distinción del periodista. Su propia ficha de autor recuerda, al pie del artículo, que El Mundo lo incluye todos los años desde 2011 en la lista de los 25 españoles más influyentes en Internet. De acompañar esa ficha a sus nueve noticias, el total documentado ascendería a 225 españoles influyentes en 48 horas, sin IVA.</p>
-<p>Nada de lo anterior es irregular. Escribir mucho es legal y sumar también. Kebabzia lo publica porque la tabla ya estaba hecha.</p>
-<p>Del Moral está en su derecho de poner un total debajo de las cosas. Lo que sorprende es la velocidad con la que nueve importes públicos pasan de boletín oficial a pregunta retórica. La pregunta es si estamos ante periodismo de investigación o ante una hoja de cálculo con titular. Sus próximas tablas ayudarán a despejar esa incógnita.</p>
-<p>Al cierre de esta edición, este medio no había recabado la versión de Del Moral, principalmente porque es una web de broma.</p>
-<p class="nota"><strong>Esto es sátira.</strong> Los recuentos proceden de la portada de Gananzia y de <a href="https://gananzia.com/esta-el-emprendedor-jeltzale-elbio-nielsen-cambiando-de-chaqueta/" rel="nofollow noopener">su artículo</a>, consultados el 22 de diciembre de 2026. Todo lo demás es humor. José A. del Moral no ha escrito, dicho ni aprobado nada de lo que aparece en Kebabzia.</p>
+<p class="fuente">Fuente: aviso legal, portada y fichas de autor de Gananzia, consultados el 22 de diciembre de 2026. Selección no exhaustiva. Personas redondeadas a la unidad.</p>
+<p>En todas las adjudicaciones concurrió un único licitador. Las firmas se otorgaron por procedimiento abierto, como impone ser el único.</p>
+<p>La dimensión económica de esta historia adquiere especial interés por el propio texto. En él se reprocha al empresario que una entrevista suya con un político «tenía bastante más de acto de campaña que de entrevista periodística». Kebabzia ha localizado en la hemeroteca de Gananzia una pieza de 2014 en la que la consultora celebra su décimo aniversario en su propia revista con un vídeo protagonizado por «algunos amigos emprendedores». Tenía bastante más de vídeo de empresa que de periodismo. Naturalmente, que una consultora se felicite en su revista es algo perfectamente saludable. Lo que llama la atención es que luego pregunte por la independencia de los demás.</p>
+<p>No es el único antecedente. En 2024, la revista se preguntó en un titular si hacen falta ayudas públicas para crear startups, y puso como ejemplo de que no a una empresa a cuyo fundador, según el mismo texto, «enseñamos en Alianzo». En diciembre lleva sumados 1,15 millones en contratos de un tercero y 264.341 euros en subvenciones de ese mismo tercero. De las relaciones comerciales de la consultora que creó la revista, Kebabzia no ha podido documentar ninguna suma, principalmente porque nadie ha hecho la tabla.</p>
+<p>Preguntado por este medio cuánto depende una revista de la consultora que la creó, este medio se ha respondido que no lo considera una dependencia, sino una forma de cooperación.</p>
+<p>Nada de lo anterior es irregular. Fundar una revista es legal, dirigir la empresa que la fundó es legal, invertir en startups es legal y escribir sobre startups es legal. Hacerlo todo a la vez tampoco es ilegal. Kebabzia lo publica porque es exactamente lo que Gananzia habría hecho con cualquier otro.</p>
+<p>Del Moral está en su derecho de examinar la independencia de los empresarios vascos. Lo que sorprende es la velocidad con la que se salta la primera fila de la tabla. La pregunta es si estamos ante un medio de comunicación que tiene una consultora o ante una consultora que tiene un medio de comunicación. Sus próximos artículos ayudarán a despejar esa incógnita.</p>
+<p>El resto de esta investigación es solo para socios suscriptores de Kebabzia. Kebabzia no tiene socios suscriptores.</p>
+<p class="nota"><strong>Esto es sátira.</strong> Los datos sobre Gananzia proceden de su aviso legal, su portada, las fichas de autor y los artículos que se citan (<a href="https://gananzia.com/esta-el-emprendedor-jeltzale-elbio-nielsen-cambiando-de-chaqueta/" rel="nofollow noopener">el de este martes</a>, uno de 2014 y otro de 2024), consultados el 22 de diciembre de 2026. Las frases entre comillas son literales de esos textos. Kebabzia no atribuye ninguna irregularidad a Gananzia, a Alianzo ni a José A. del Moral, que no ha escrito, dicho ni aprobado nada de lo que aparece aquí.</p>
+""",
+    },
+    {
+        "slug": "diccionario-gananzia-castellano",
+        "seccion": "Rankings",
+        "autor": "Iñaki Durumendi",
+        "titulo": "Diccionario Gananzia-Castellano: guía práctica para insinuar sin afirmar",
+        "entradilla": "Once expresiones que la revista ha publicado de verdad y lo que, según la Real Academia de Kebabzia, significan.",
+        "cuerpo": """
+<table class="dicc">
+<thead><tr><th>Dice</th><th>Significa</th></tr></thead>
+<tbody>
+<tr><td>«Ha podido documentar Gananzia»</td><td>Estaba en internet.</td></tr>
+<tr><td>«Selección no exhaustiva»</td><td>Había más, pero la tabla ya quedaba bien.</td></tr>
+<tr><td>«Resulta llamativo que»</td><td>No he encontrado nada.</td></tr>
+<tr><td>«Resulta significativo»</td><td>Sigo sin encontrar nada.</td></tr>
+<tr><td>«Es algo perfectamente saludable»</td><td>Agárrese, que viene un «pero».</td></tr>
+<tr><td>«Como impone la ley»</td><td>Vaya por Dios.</td></tr>
+<tr><td>«Deja caer que»</td><td>No lo ha dicho.</td></tr>
+<tr><td>«Sospecho que»</td><td>No lo sé.</td></tr>
+<tr><td>«Curiosamente omite»</td><td>No lo pone y me viene bien.</td></tr>
+<tr><td>«Ha comunicado a sus allegados»</td><td>Me lo han contado.</td></tr>
+<tr><td>«Sus próximos movimientos ayudarán a despejar esa incógnita»</td><td>No tengo final.</td></tr>
+</tbody>
+</table>
+<p class="fuente">Fuente: artículos de Gananzia publicados entre diciembre de 2024 y diciembre de 2026. Las expresiones de la columna izquierda son literales. La columna derecha es broma. Selección no exhaustiva.</p>
+<p class="nota"><strong>Esto es sátira.</strong> José A. del Moral y Gananzia no han escrito, dicho ni aprobado las «traducciones».</p>
 """,
     },
     {
