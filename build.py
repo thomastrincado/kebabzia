@@ -17,12 +17,12 @@ ARTICULOS = [
         "seccion": "Salsas",
         "autor": "Iñaki Durumendi",
         "titulo": "¿Está el emprendedor Baldomero Lasagabaster cambiando de salsa?",
-        "entradilla": "Antes del cambio de dueño del Döner Abando pedía salsa blanca con tanta convicción que aseguraba que su hijo, recién nacido, la pediría en 2050 y 2070. Ahora duda. «Yo soy de salsa blanca hasta hoy. Mañana no sé», afirma.",
+        "entradilla": "Pedía salsa blanca con tanta convicción que aseguraba que su hijo, recién nacido, la pediría en 2050 y 2070. Ahora duda. «Yo soy de salsa blanca hasta hoy. Mañana no sé», afirma.",
         "cuerpo": """
-<p>Antes del cambio de dueño del Döner Abando, el emprendedor Baldomero Lasagabaster se mostraba tan identificado con la salsa blanca que aseguraba que su hijo, recién nacido, la pediría en 2050 y 2070. Tras la llegada del nuevo encargado, partidario de la picante, ha sido visto charlando con él junto al asador y ha puesto en duda su propia continuidad como cliente de la blanca. «Yo soy de salsa blanca hasta hoy. Mañana no sé», afirma.</p>
+<p><span class="lugar">BILBAO.</span> Antes del cambio de encargado del Döner Abando, el emprendedor Baldomero Lasagabaster se mostraba tan identificado con la salsa blanca que aseguraba que su hijo, recién nacido, la pediría en 2050 y 2070. Tras la llegada del nuevo encargado, partidario de la picante, ha sido visto charlando con él junto al asador y ha puesto en duda su propia continuidad en la blanca. «Yo soy de salsa blanca hasta hoy. Mañana no sé», afirma.</p>
 <p>Lasagabaster, de 45 años y vecino del barrio desde hace más de dos décadas, mantiene una importante relación comercial con el establecimiento. Solo nueve kebabs que ha podido documentar Kebabzia en los tiques oficiales suman 54,50 euros, sin IVA, al margen de las patatas, pero el número total de pedidos supera los 45.</p>
-<p>La conversación que mantuvo en campaña con el anterior encargado tenía bastante más de acto de adhesión que de pedido. Lasagabaster hablaba de la salsa blanca en primera persona del plural. Al referirse a la experiencia del local con el yogur, incluso se corregía a sí mismo: «No tenéis, tenemos, ¿no?, muchos años de salsa».</p>
-<p>Apenas había transcurrido un minuto y medio de su visita del martes cuando el emprendedor miró el bote rojo. Fuentes de la cola, que pidieron no ser identificadas porque tenían prisa, confirman que lo miró «bastante».</p>
+<p>Su última conversación con el anterior encargado tenía bastante más de acto de adhesión que de pedido. Lasagabaster hablaba de la salsa blanca en primera persona del plural e incluso se corregía a sí mismo: «No tenéis, tenemos, ¿no?, muchos años de yogur».</p>
+<p>Apenas había transcurrido un minuto y medio de su visita del martes cuando el emprendedor miró el bote rojo. Fuentes de la cola confirman que lo miró «bastante».</p>
 <p>Los registros de consumo permiten poner algunas cifras a esa relación:</p>
 <table>
 <caption>Kebabs adjudicados a Baldomero Lasagabaster</caption>
@@ -32,102 +32,118 @@ ARTICULOS = [
 <tr><td>Durum mixto con todo, otra vez (2025)</td><td>Döner Abando</td><td>6,50 €</td></tr>
 <tr><td>Kebab de pollo en pan (2026)</td><td>Döner Abando</td><td>5,50 €</td></tr>
 <tr><td>Menú durum con bebida (2026)</td><td>Döner Abando</td><td>8,00 €</td></tr>
-<tr><td>Falafel «por probar» (2026)</td><td>Döner Abando</td><td>5,00 €</td></tr>
+<tr><td>Falafel (2026)</td><td>Döner Abando</td><td>5,00 €</td></tr>
 <tr><td>Plato combinado número 4 (2026)</td><td>Döner Abando</td><td>9,00 €</td></tr>
-<tr><td>Durum pequeño «que no tengo mucha hambre» (2026)</td><td>Döner Abando</td><td>4,50 €</td></tr>
+<tr><td>Durum pequeño (2026)</td><td>Döner Abando</td><td>4,50 €</td></tr>
 <tr><td>Kebab de ternera sin cebolla (2026)</td><td>Döner Abando</td><td>5,50 €</td></tr>
 <tr><td>Ración de patatas para compartir, no compartida (2026)</td><td>Döner Abando</td><td>4,00 €</td></tr>
 </tbody>
 <tfoot><tr><td colspan="2">Total</td><td>54,50 €</td></tr></tfoot>
 </table>
-<p class="fuente">Fuente: tiques encontrados en el bolsillo de un abrigo. Selección no exhaustiva. Importes redondeados al céntimo, excluidas las servilletas.</p>
-<p>En las dos mayores compras, Lasagabaster fue el único cliente que había en la cola. Ambos kebabs se adquirieron por procedimiento abierto, como impone el mostrador. El pedido más reciente de los localizados fue adjudicado tres días antes del cambio de encargado. En este caso había cuatro personas esperando.</p>
-<p>Conviene precisar que nada de lo anterior es irregular, ilegal ni siquiera raro. Kebabzia lo publica igualmente porque ya había hecho la tabla.</p>
-<p>Lasagabaster está en su derecho de cambiar de salsa e incluso de pedir las dos. Lo que sorprende es la velocidad con la que ha pasado de imaginar el pedido de su hijo dentro de medio siglo a no tener claro el suyo de mañana.</p>
-<p>La pregunta es si estamos ante un ejercicio de autocrítica que le llevará a reformar la salsa blanca desde dentro o ante un cambio de posicionamiento coincidente con el nuevo reparto de botes. Sus próximos pedidos ayudarán a despejar esa incógnita, y los nuestros también, porque seguiremos allí mirando.</p>
+<p class="fuente">Fuente: tiques hallados en el bolsillo de un abrigo. Selección no exhaustiva. Importes redondeados al céntimo, excluidas las servilletas.</p>
+<p>En las dos mayores compras, Lasagabaster fue el único cliente que había en la cola. Ambos kebabs se adquirieron por procedimiento abierto, como impone el mostrador. El pedido más reciente fue adjudicado tres días antes del cambio de encargado.</p>
+<p>Nada de lo anterior es irregular. Kebabzia lo publica porque la tabla ya estaba hecha.</p>
+<p>Lasagabaster está en su derecho de cambiar de salsa. Lo que sorprende es la velocidad con la que ha pasado de imaginar el pedido de su hijo dentro de medio siglo a no tener claro el suyo de mañana. La pregunta es si estamos ante un ejercicio de autocrítica o ante un cambio de posicionamiento coincidente con el nuevo reparto de botes.</p>
+<p>Al cierre de esta edición, Lasagabaster había pedido «mitad y mitad», extremo que Kebabzia ya analiza en una segunda tabla.</p>
 """,
     },
     {
-        "slug": "pregunta-en-titular-evita-afirmar-algo",
+        "slug": "signos-de-interrogacion-evitan-afirmar-algo",
         "seccion": "Inquietos",
         "autor": "Iñaki Durumendi",
-        "titulo": "Una pregunta en un titular evita por decimocuarta vez este mes tener que afirmar algo",
-        "entradilla": "«Si lo pones entre interrogaciones ya no lo has dicho tú, lo ha pensado el lector», explica el signo de apertura, que trabaja a jornada completa.",
+        "titulo": "Signos de interrogación evitan por decimocuarta vez este mes que un titular tenga que afirmar algo",
+        "entradilla": "«Con nosotros delante ya no lo dice el periodista, lo piensa el lector», explica el de apertura.",
         "cuerpo": """
-<p>Un signo de interrogación de apertura y su compañero de cierre han conseguido este mes, por decimocuarta vez consecutiva, que un titular insinúe algo sin que nadie tenga que sostenerlo después. «Es un trabajo discreto pero muy agradecido», ha declarado el de cierre, visiblemente encorvado.</p>
-<p>El procedimiento es sencillo. Se toma una afirmación que no se puede demostrar, se le añaden dos signos y se publica. Si alguien protesta, se le recuerda que solo era una pregunta. Si nadie protesta, se da por contestada.</p>
-<p>Expertos en titulares consultados por Kebabzia coinciden en que la técnica tiene un índice de éxito del 100%, dado que la respuesta nunca llega a publicarse. «El último párrafo siempre dice que el tiempo lo dirá. El tiempo, que yo sepa, todavía no ha dicho nada», señala uno de ellos.</p>
-<p>Los dos signos han pedido un aumento. La dirección estudia la propuesta bajo el titular interno «¿Se merecen un aumento los signos de interrogación?», lo que en la práctica significa que no.</p>
-<p>¿Es este artículo un ejemplo de lo mismo que critica? Sus próximos párrafos ayudarían a despejar esa incógnita, pero no hay más.</p>
+<p><span class="lugar">BILBAO.</span> Colocándose con discreción a ambos lados de una frase que nadie estaba en condiciones de demostrar, dos signos de interrogación evitaron el martes, por decimocuarta vez en lo que va de mes, que un titular tuviera que afirmar algo. «Con nosotros delante ya no lo dice el periodista, lo piensa el lector, que es quien luego carga con ello», explicó el signo de apertura, de 11 puntos, añadiendo que el índice de éxito del procedimiento es del 100% dado que la respuesta nunca llega a publicarse. «Si alguien protesta, solo era una pregunta. Si nadie protesta, se da por contestada. El último párrafo dice que el tiempo lo dirá y nos vamos todos a casa». Al cierre de esta edición, ambos signos habían solicitado un aumento de sueldo, petición que la dirección estudia bajo el titular interno «¿Se merecen un aumento los signos de interrogación?».</p>
 """,
     },
     {
-        "slug": "investigacion-revela-que-un-vecino-ha-cambiado-de-opinion",
+        "slug": "periodista-descubre-que-un-hombre-ha-cambiado-de-opinion",
         "seccion": "Mostrador",
         "autor": "Iñaki Durumendi",
-        "titulo": "Una exhaustiva investigación de tres pestañas del navegador revela que un vecino ha cambiado de opinión",
-        "entradilla": "El hombre opinaba una cosa en noviembre y otra distinta en diciembre. Kebabzia ha podido acceder en exclusiva a ambas, que estaban publicadas.",
+        "titulo": "Periodista de investigación descubre, tras ver dos vídeos de YouTube enteros, que un hombre ha cambiado de opinión",
+        "entradilla": "Los hechos estaban publicados por el propio interesado, con su nombre, su cara y un botón de suscribirse.",
         "cuerpo": """
-<p>Un equipo de investigación de Kebabzia, formado por una persona y un café, ha destapado tras varios minutos de trabajo que un vecino de la margen izquierda pensaba una cosa hace un mes y ahora piensa otra. Los hechos han sido contrastados con dos vídeos que el propio vecino había subido a internet con su nombre, su cara y un botón de suscribirse.</p>
-<p>«Fue muy duro. Tuve que ver los dos enteros», relata el autor de la investigación, que solicitó protección de fuentes para un enlace público.</p>
-<p>La pieza incluye una tabla. No se sabe muy bien de qué, pero suma. «Una tabla con un total abajo da mucha seriedad. El lector ve una cifra en negrita y entiende que ha pasado algo», explican desde la redacción, que es también el salón.</p>
-<p>El vecino, por su parte, ha reconocido los hechos. «Sí, cambié de opinión. Me pasa a veces, sobre todo después de pensar», ha confesado, sin que hasta el momento se le conozca abogado.</p>
-<p>La investigación concluye recordando que cambiar de opinión es perfectamente legítimo, frase que ocupa una línea de las ochenta y cuatro dedicadas a sugerir lo contrario.</p>
-<p>Kebabzia seguirá informando en cuanto el vecino vuelva a opinar algo.</p>
+<p><span class="lugar">BARAKALDO.</span> Tras varios minutos de trabajo que él mismo calificó de «exhaustivos», el periodista de investigación Íñigo Arteta, de 52 años, reveló el martes que un vecino de la margen izquierda pensaba una cosa en noviembre y otra distinta en diciembre. «Tuve que ver los dos vídeos enteros, a velocidad normal», declaró Arteta, que solicitó protección de fuentes para un enlace público y precisó que la exclusiva se sostiene sobre declaraciones difundidas por el propio vecino con su nombre, su cara y un botón de suscribirse. «Hemos añadido una tabla. No guarda relación con el cambio de opinión, pero suma 54,50 euros y el total va en negrita. El lector ve una cifra en negrita y entiende que ha pasado algo». El vecino, por su parte, reconoció los hechos y admitió que cambia de opinión «a veces, sobre todo después de pensar». Al cierre de esta edición, Arteta trabajaba ya en una segunda entrega tras detectar que el hombre había dado «me gusta» a una foto.</p>
 """,
     },
     {
-        "slug": "las-25-personas-mas-influyentes-de-este-portal",
+        "slug": "director-revalida-primer-puesto-en-el-ranking-de-su-portal",
         "seccion": "Rankings",
         "autor": "Iñaki Durumendi",
-        "titulo": "Ranking: las 25 personas más influyentes de este portal, según este portal",
-        "entradilla": "El director de Kebabzia ocupa los puestos 1 a 19. El resto del podio se lo reparten el repartidor, el router y una señora que entró por error buscando una receta.",
+        "titulo": "Director de portal revalida el primer puesto en el ranking de personas más influyentes de su portal",
+        "entradilla": "El galardonado, que también ocupa los dieciocho puestos siguientes, se comunicó la noticia a sí mismo.",
         "cuerpo": """
-<p>Un año más, Kebabzia publica su prestigioso ranking de las personas más influyentes de Kebabzia, elaborado con una metodología rigurosa que consiste en que lo hace el director.</p>
-<p>Iñaki Durumendi, director, redactor jefe, redactor raso, fotógrafo, moderador de comentarios y único comentarista, revalida el primer puesto y debuta además en los dieciocho siguientes. «Es un honor que no me esperaba», ha declarado tras comunicarse la noticia a sí mismo.</p>
+<p><span class="lugar">BILBAO.</span> En lo que el jurado describió como una decisión «muy reñida hasta el último momento», el director de Kebabzia, Iñaki Durumendi, revalidó el lunes el primer puesto en el ranking de las 25 personas más influyentes de Kebabzia, que elabora cada año el director de Kebabzia. «Es un honor que no me esperaba», declaró Durumendi tras comunicarse la noticia a sí mismo, añadiendo que su presencia ininterrumpida en la lista es, a su vez, el principal mérito que se valora para volver a incluirlo.</p>
 <table>
 <caption>Personas más influyentes de Kebabzia (2026)</caption>
 <thead><tr><th>Puesto</th><th>Nombre</th><th>Mérito</th></tr></thead>
 <tbody>
-<tr><td>1 a 19</td><td>Iñaki Durumendi</td><td>Firma todas las noticias del día</td></tr>
+<tr><td>1 a 19</td><td>Iñaki Durumendi</td><td>Firma todas las noticias</td></tr>
 <tr><td>20</td><td>El repartidor</td><td>Trae la cena a la redacción</td></tr>
-<tr><td>21</td><td>El router</td><td>Sin él no hay periodismo</td></tr>
-<tr><td>22</td><td>Señora de Getxo</td><td>Entró buscando una receta de durum</td></tr>
-<tr><td>23</td><td>El botón de «Leer más»</td><td>Trayectoria</td></tr>
-<tr><td>24</td><td>Un bot ruso</td><td>Lector más fiel</td></tr>
-<tr><td>25</td><td>Vacante</td><td>Se aceptan candidaturas</td></tr>
+<tr><td>21</td><td>El router</td><td>Trayectoria</td></tr>
+<tr><td>22</td><td>Señora de Getxo</td><td>Entró buscando una receta</td></tr>
+<tr><td>23</td><td>Un bot</td><td>Lector más fiel</td></tr>
+<tr><td>24</td><td>El botón de «Leer más»</td><td>Revelación del año</td></tr>
+<tr><td>25</td><td>Vacante</td><td>Declarado desierto</td></tr>
 </tbody>
 </table>
-<p class="fuente">Fuente: elaboración propia. Muy propia.</p>
-<p>La biografía del ganador recuerda que este mismo portal lo incluye todos los años en esta misma lista, dato que a su vez sirve como principal mérito para volver a incluirlo.</p>
+<p class="fuente">Fuente: elaboración propia.</p>
+<p>Al cierre de esta edición, la señora de Getxo había impugnado el resultado al considerar que el router «no ha hecho nada en todo el año».</p>
 """,
     },
     {
-        "slug": "once-noticias-el-mismo-dia-firmadas-por-la-misma-persona",
+        "slug": "redaccion-de-un-solo-hombre-convoca-huelga-contra-si-misma",
         "seccion": "Emprendimiento",
         "autor": "Iñaki Durumendi",
-        "titulo": "Un medio publica once noticias el mismo día firmadas por la misma persona, que niega estar cansada",
-        "entradilla": "«Tenemos una redacción muy cohesionada», asegura el redactor, que se ha concedido a sí mismo el premio al empleado del mes por 147ª vez.",
+        "titulo": "Redacción formada por un solo hombre convoca huelga contra sí misma y la revienta",
+        "entradilla": "La dirección, compuesta por la misma persona, calificó el paro de «irresponsable».",
         "cuerpo": """
-<p>La redacción de Kebabzia vivió ayer una jornada frenética en la que su plantilla al completo, es decir, él, publicó once noticias, un ranking y una rectificación de la tercera noticia.</p>
-<p>«Las reuniones de primera hora son muy ágiles. Propongo los temas, me los apruebo y me pongo plazos que luego incumplo, así que me echo la bronca», detalla el redactor, que mantiene una relación tensa con su jefe.</p>
-<p>El conflicto laboral no es nuevo. En octubre, el comité de empresa, compuesto por la misma persona, convocó una huelga que la dirección, compuesta por la misma persona, calificó de «irresponsable». La huelga fracasó porque el esquirol también era él.</p>
-<p>Pese a todo, el ambiente es bueno. La cena de Navidad se celebrará en el Döner Abando, mesa para uno, y habrá amigo invisible. «Este año creo que sé quién me ha tocado», adelanta.</p>
-<p>Esta noticia, la duodécima del día, también la ha escrito él.</p>
+<p><span class="lugar">BILBAO.</span> Denunciando una carga de trabajo de once noticias, un ranking y una rectificación diarias, el comité de empresa de un medio digital vizcaíno, integrado por su único trabajador, convocó el jueves una huelga indefinida que fracasó a los cuarenta minutos cuando el propio convocante acudió a su puesto como esquirol. «No vamos a ceder al chantaje», declaró el director, de 54 años, que es también el redactor, el fotógrafo, el comité y el esquirol, añadiendo que la plantilla está «muy cohesionada» y que las reuniones de primera hora son ágiles porque propone los temas, se los aprueba y se pone plazos que después incumple. «El ambiente es bueno. Lo que pasa es que hay una persona que lo envenena todo». Al cierre de esta edición, la empresa había confirmado que la cena de Navidad se celebrará en una mesa para uno y que habrá amigo invisible.</p>
 """,
     },
     {
         "slug": "adjudican-un-kebab-al-unico-vecino-que-tenia-hambre",
         "seccion": "Mostrador",
         "autor": "Iñaki Durumendi",
-        "titulo": "Escándalo: adjudican un kebab por procedimiento abierto al único vecino que tenía hambre",
-        "entradilla": "Kebabzia ha podido saber que a la licitación solo concurrió una persona. El resto del barrio ya había cenado.",
+        "titulo": "Adjudican un kebab por procedimiento abierto al único vecino que tenía hambre",
+        "entradilla": "A la licitación solo concurrió una persona. El resto del barrio ya había cenado.",
         "cuerpo": """
-<p>Un kebab valorado en 6,50 euros fue adjudicado el pasado jueves, a las 23:40, a la única persona que lo pidió. Así se desprende de la documentación a la que ha tenido acceso Kebabzia, consistente en mirar por el escaparate.</p>
-<p>El procedimiento fue abierto: la puerta lo estaba. Cualquiera pudo presentarse. Nadie más lo hizo, circunstancia que este medio no considera irregular pero que escribe en una frase aparte, sola, para que parezca que sí.</p>
-<p>Solo había un licitador.</p>
-<p>Preguntado por este medio, el adjudicatario se limitó a responder «tenía hambre», versión que no hemos podido desmentir. El establecimiento, por su parte, defiende que el pliego de condiciones estaba a la vista de todos, plastificado y con fotos.</p>
-<p>No es la única relación del vecino con el local. Kebabzia ha identificado también una ayuda pública: el encargado le regaló una vez un té.</p>
+<p><span class="lugar">BILBAO.</span> Según se desprende de la documentación a la que ha tenido acceso este medio, consistente en mirar por el escaparate, un kebab valorado en 6,50 euros fue adjudicado el jueves a las 23:40 al único vecino que lo pidió. «El procedimiento fue abierto porque la puerta lo estaba», señaló el encargado del Döner Abando, Mehmet Yilmaz, precisando que el pliego de condiciones llevaba meses a la vista de todos, plastificado y con fotos, y que cualquiera pudo presentarse. «Vino uno. Le di el kebab. No sé qué más quieren que haga». El adjudicatario, Jon Ander Urrutia, de 31 años, alegó en su defensa que «tenía hambre», versión que Kebabzia no ha podido desmentir. Al cierre de esta edición, este medio había identificado también una ayuda pública: Yilmaz le regaló una vez un té.</p>
+""",
+    },
+    {
+        "slug": "lector-termina-articulo-sin-averiguar-que-ha-pasado",
+        "seccion": "Inquietos",
+        "autor": "Iñaki Durumendi",
+        "titulo": "Lector termina artículo de 1.400 palabras y dos tablas sin averiguar qué ha pasado",
+        "entradilla": "«Hay un señor, hay una salsa y hay 54,50 euros de algo», resume.",
+        "cuerpo": """
+<p><span class="lugar">PORTUGALETE.</span> Levantando la vista del móvil con la expresión de quien ha bajado a un trastero y no recuerda a qué, el vecino Koldo Aranburu, de 38 años, confirmó el miércoles que había terminado un artículo de 1.400 palabras y dos tablas sin averiguar qué había pasado. «Hay un señor, hay una salsa y hay 54,50 euros de algo. En un momento dado se dice que todo es legal, y luego sigue», explicó Aranburu, añadiendo que leyó dos veces el último párrafo por si la noticia estaba allí y encontró que sus próximos movimientos ayudarán a despejar la incógnita. «Yo creo que el señor ha hecho algo. O está a punto. O lo hizo otro y él pasaba». Al cierre de esta edición, Aranburu había reenviado el artículo a tres grupos de WhatsApp con el comentario «tremendo».</p>
+""",
+    },
+    {
+        "slug": "kebabzia-en-cifras",
+        "seccion": "Rankings",
+        "autor": "Iñaki Durumendi",
+        "titulo": "El periodismo económico local, en cifras",
+        "entradilla": "Kebabzia desglosa los números que explican un sector que, sobre todo, desglosa números.",
+        "cuerpo": """
+<table class="cifras">
+<tbody>
+<tr><td>1.078</td><td>Páginas de archivo</td></tr>
+<tr><td>1</td><td>Personas que las han escrito</td></tr>
+<tr><td>14</td><td>Titulares con pregunta publicados este mes</td></tr>
+<tr><td>0</td><td>Respuestas</td></tr>
+<tr><td>84</td><td>Líneas dedicadas a sugerir algo</td></tr>
+<tr><td>1</td><td>Líneas aclarando que es perfectamente legal</td></tr>
+<tr><td>3</td><td>Días antes de algo en los que siempre ocurrió otra cosa</td></tr>
+<tr><td>9</td><td>Filas de una tabla seria</td></tr>
+<tr><td>45</td><td>Filas que no cabían pero se mencionan</td></tr>
+<tr><td>100%</td><td>Totales en negrita</td></tr>
+</tbody>
+</table>
+<p class="fuente">Fuente: elaboración propia. Selección no exhaustiva.</p>
 """,
     },
 ]
@@ -184,10 +200,10 @@ def pagina(titulo, contenido, raiz=""):
         f'<li><a href="{raiz}{a["slug"]}.html">{e(a["titulo"])}</a></li>' for a in ARTICULOS[:5]
     )
     leidos = "".join(
-        f'<li><a href="{raiz}{a["slug"]}.html">{e(a["titulo"])}</a></li>' for a in reversed(ARTICULOS[-4:])
+        f'<li><a href="{raiz}{a["slug"]}.html">{e(a["titulo"])}</a></li>' for a in reversed(ARTICULOS[-5:])
     )
     rankings = "".join(
-        f'<li><a href="{raiz}las-25-personas-mas-influyentes-de-este-portal.html">{e(r)}</a></li>' for r in RANKINGS
+        f'<li><a href="{raiz}kebabzia-en-cifras.html">{e(r)}</a></li>' for r in RANKINGS
     )
     return f"""<!DOCTYPE html>
 <html lang="es">

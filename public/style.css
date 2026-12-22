@@ -46,3 +46,6 @@ aside a{text-decoration:none}
 .caja p{font-size:15px;margin:0}
 footer{border-top:3px double var(--tinta);max-width:1120px;margin:20px auto 0;padding:20px;font:14px/1.5 system-ui,sans-serif;color:var(--gris);text-align:center}
 .caja h2{border-top:0;padding-top:14px}
+.lugar{font:700 14px/1 system-ui,sans-serif;letter-spacing:.06em}
+.cifras td:first-child{font:700 34px/1.1 Georgia,serif;color:var(--salsa);text-align:right;white-space:nowrap;width:1%;padding-right:18px}
+.cifras td:last-child{text-align:left;white-space:normal;font-size:17px;vertical-align:middle}
