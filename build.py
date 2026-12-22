@@ -14,6 +14,39 @@ SECCIONES = ["Salsas", "Inquietos", "Mostrador", "Rankings", "Emprendimiento"]
 
 ARTICULOS = [
     {
+        "slug": "esta-el-periodista-de-gananzia-sumando-demasiado",
+        "seccion": "Inquietos",
+        "autor": "Iñaki Durumendi",
+        "titulo": "¿Está el periodista José A. del Moral sumando demasiado?",
+        "entradilla": "El periodista de Gananzia firmó nueve de las diez últimas noticias de su portada en 48 horas. Una de ellas contiene dos tablas, dieciséis filas y dos totales en negrita. Kebabzia le aplica su propio método.",
+        "cuerpo": """
+<p><span class="lugar">BILBAO.</span> Antes de publicar el martes un artículo titulado con una pregunta, el periodista José A. del Moral ya había firmado otras ocho noticias en la portada de Gananzia, la revista online para el emprendedor vasco. Así se desprende de una exhaustiva investigación de Kebabzia, consistente en abrir la portada y contar.</p>
+<p>Solo diez piezas que ha podido documentar este medio, publicadas entre el 21 y el 22 de diciembre, arrojan nueve firmas de Del Moral, al margen de los rankings, pero el archivo de la revista supera las 1.078 páginas.</p>
+<table>
+<caption>Noticias adjudicadas a José A. del Moral (21 y 22 de diciembre)</caption>
+<thead><tr><th>Sección</th><th>Medio</th><th>Firmas</th></tr></thead>
+<tbody>
+<tr><td>Emprendimiento</td><td>Gananzia</td><td>3</td></tr>
+<tr><td>Política</td><td>Gananzia</td><td>2</td></tr>
+<tr><td>Finanzas/Inversión</td><td>Gananzia</td><td>2</td></tr>
+<tr><td>Industria</td><td>Gananzia</td><td>1</td></tr>
+<tr><td>Inmobiliario/Distribución</td><td>Gananzia</td><td>1</td></tr>
+</tbody>
+<tfoot><tr><td colspan="2">Total</td><td>9</td></tr></tfoot>
+</table>
+<p class="fuente">Fuente: portada de Gananzia consultada el 22 de diciembre de 2026. Selección no exhaustiva. Firmas redondeadas a la unidad, excluidos los rankings.</p>
+<p>En la décima noticia concurrió otro firmante. Todas las piezas se publicaron por procedimiento abierto, como impone internet.</p>
+<p>La dimensión aritmética de esta historia adquiere especial interés por la pieza más reciente. En ella, Del Moral se pregunta si un emprendedor está cambiando de chaqueta y, para responderse, suma nueve contratos públicos en una tabla y siete subvenciones en otra. El texto precisa que los contratos se adjudicaron como impone la ley. Después continúa.</p>
+<p>Kebabzia ha identificado en ese artículo dieciséis filas, dos totales en negrita, dos «selección no exhaustiva» y una incógnita que, según su último párrafo, despejarán los próximos movimientos del interesado. Dos de los diez titulares de la portada son preguntas. Ninguna ha sido contestada.</p>
+<p>«Yo solo sumo lo que me ponen delante», declaró la función Autosuma, única fuente que ha accedido a hablar con este medio, antes de añadir que nadie le preguntó si los sumandos tenían algo que ver entre sí.</p>
+<p>No es la única distinción del periodista. Su propia ficha de autor recuerda, al pie del artículo, que El Mundo lo incluye todos los años desde 2011 en la lista de los 25 españoles más influyentes en Internet. De acompañar esa ficha a sus nueve noticias, el total documentado ascendería a 225 españoles influyentes en 48 horas, sin IVA.</p>
+<p>Nada de lo anterior es irregular. Escribir mucho es legal y sumar también. Kebabzia lo publica porque la tabla ya estaba hecha.</p>
+<p>Del Moral está en su derecho de poner un total debajo de las cosas. Lo que sorprende es la velocidad con la que nueve importes públicos pasan de boletín oficial a pregunta retórica. La pregunta es si estamos ante periodismo de investigación o ante una hoja de cálculo con titular. Sus próximas tablas ayudarán a despejar esa incógnita.</p>
+<p>Al cierre de esta edición, este medio no había recabado la versión de Del Moral, principalmente porque es una web de broma.</p>
+<p class="nota"><strong>Esto es sátira.</strong> Los recuentos proceden de la portada de Gananzia y de <a href="https://gananzia.com/esta-el-emprendedor-jeltzale-elbio-nielsen-cambiando-de-chaqueta/" rel="nofollow noopener">su artículo</a>, consultados el 22 de diciembre de 2026. Todo lo demás es humor. José A. del Moral no ha escrito, dicho ni aprobado nada de lo que aparece en Kebabzia.</p>
+""",
+    },
+    {
         "slug": "esta-el-emprendedor-cambiando-de-salsa",
         "seccion": "Salsas",
         "autor": "Iñaki Durumendi",
@@ -284,7 +317,7 @@ def pagina(titulo, contenido, raiz="", n=0):
 </aside>
 </div>
 <footer>
-<p><strong>Kebabzia es una publicación satírica.</strong> Los personajes, citas, cifras y establecimientos son inventados. Cualquier parecido con la realidad es periodismo de investigación.</p>
+<p><strong>Kebabzia es una publicación satírica.</strong> Los personajes, citas y establecimientos son inventados, y los medios reales que se parodian no participan en ella. Cualquier parecido con la realidad es periodismo de investigación.</p>
 <p>© 2026 Kebabzia. <a href="{raiz}sobre.html">Aviso legal y de sátira</a></p>
 </footer>
 </body>
@@ -353,7 +386,7 @@ def construir():
     sobre = """<article class="entrada">
 <h1>Aviso legal y de sátira</h1>
 <p>Kebabzia es una web de humor. Publica ficción satírica en la tradición de las revistas de parodia informativa: titulares solemnes para hechos absurdos.</p>
-<p>Todo lo que aparece aquí es inventado: las personas, las citas, las cifras, las tablas, los tiques y el Döner Abando. Ninguna noticia describe hechos reales ni debe leerse como información. Ningún personaje representa a una persona real.</p>
+<p>Todo lo que aparece aquí es inventado: las personas, las citas, las cifras, las tablas, los tiques y el Döner Abando. Ninguna noticia debe leerse como información. Los personajes son inventados, con una excepción: cuando una pieza cita por su nombre a un medio o a un periodista, lo hace para parodiar lo que ha publicado, lo indica al pie y no le atribuye declaraciones.</p>
 <p>Lo que sí parodiamos son costumbres del periodismo económico local: el titular con pregunta, la tabla con total en negrita y la frase «está en su derecho, pero».</p>
 <p>Los anuncios también son de broma: las marcas no existen y no se vende nada. La foto del autor es una imagen generada de un personaje inventado.</p>
 <p>Kebabzia no tiene relación con ningún otro medio de comunicación, se llame como se llame.</p>

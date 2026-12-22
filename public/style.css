@@ -64,3 +64,5 @@ main .anuncio.horizontal{margin:22px 0 0}
 .autor img{border-radius:50%;flex:none;object-fit:cover;object-position:50% 30%}
 @media (max-width:480px){.autor{flex-direction:column;align-items:center}}
 .suma{font:700 40px/1 Georgia,serif!important;color:var(--salsa);margin:4px 0 8px!important}
+.nota{margin-top:26px;padding:12px 14px;border:1px solid var(--linea);font:13.5px/1.5 system-ui,sans-serif;color:var(--gris)}
+.nota a{color:var(--salsa)}
